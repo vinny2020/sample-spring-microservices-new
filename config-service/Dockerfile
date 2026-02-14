@@ -1,4 +1,4 @@
-FROM openjdk:8-jre-alpine
+FROM eclipse-temurin:24-jre
 ENV APP_FILE config-service-1.0-SNAPSHOT.jar
 ENV APP_HOME /app
 EXPOSE 8088
